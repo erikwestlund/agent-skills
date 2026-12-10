@@ -168,6 +168,21 @@ here with a short note on the rule it shows.
   - Before: "A star's position: each sighting includes many small errors."
   - After: "Each measurement of a star's position adds up many small errors
     from the instrument, the air, and the observer."
+- **Prefer the clearer phrase to the shorter one.** Use a few more words
+  when they read more plainly.
+  - Before: "Error sources"
+  - After: "Sources of error"
+- **Use the precise statistical term, and keep it accurate.** Name the
+  distribution and say what converges. Check that the term is literally true:
+  one uniform source already is uniform, so it "follows" a uniform
+  distribution and does not "converge" to one.
+  - Before: "More error sources bring the pile closer to the normal curve."
+    and "With one error source, ... so the pile is flat. With two, it forms a
+    triangle."
+  - After: "As sources of error increase, the total error converges to a
+    normal distribution." and "With one source of error, ... so the errors
+    follow a uniform distribution. With two, the errors follow a triangular
+    distribution."
 - **Use the field's own term.** Astronomers record a star's position, so the
   copy says "position."
 - **Keep the text plain when the visuals are playful.** Do not give examples
