@@ -133,12 +133,51 @@ Treat every pattern below as a firm ban.
 - **Fragment-style drama.** Write complete sentences.
 - **Slogans and clichés.** Delete phrases such as "Built for teams that ship"
   and "Unlock your potential."
+- **Personified data.** Data points, samples, and simulated draws do not
+  "arrive," "appear," or "show up." Say what the quantity is and what happens
+  to it, such as errors that accumulate or heights that pile up.
 
 ## Sentence Construction
 
 - Give a count its own short declarative sentence instead of appending it as a
   trailing aside.
 - End a sentence when its information ends. Remove trailing flourishes.
+
+## Corrections From Erik
+
+Each pair below is text an agent wrote and Erik's rewrite of it. Treat the
+pairs as examples of the rules above. When Erik rewrites copy, add the pair
+here with a short note on the rule it shows.
+
+- **Instructions name the control and say what it shows.**
+  - Before: "Take a few more sightings. Each one misses by a different amount."
+  - After: "You can click 'Take another sighting' below to see how each
+    sighting is slightly different."
+- **Say what a mark represents in plain terms.** Avoid shorthand such as
+  "total miss."
+  - Before: "Each dot is one sighting, placed at its total miss."
+  - After: "Each dot below represents the measurement error in a single
+    sighting."
+- **Data does not arrive.** Name the quantity and what happens to it.
+  - Before: "Watch 5,000 sightings arrive"
+  - After: "Watch the errors of 5,000 sightings accumulate"
+  - Before: "Press Play. Most sightings land near the true position."
+  - After: "Click 'Play' below to watch how errors in each sighting
+    accumulate into a bell shape."
+- **Describe with a full sentence.** Avoid a "Topic: fragment" summary.
+  - Before: "A star's position: each sighting includes many small errors."
+  - After: "Each measurement of a star's position adds up many small errors
+    from the instrument, the air, and the observer."
+- **Use the field's own term.** Astronomers record a star's position, so the
+  copy says "position."
+- **Keep the text plain when the visuals are playful.** Do not give examples
+  cute names.
+  - Before: "pancake-42", "that's Pat", "all the curious things"
+  - After: plain numbers and plain descriptions
+  - Before: "Small, random differences over time produce bell curves. Below
+    are three simulations showing how it works."
+  - After: "Small, random differences over time produce normal curves. The
+    below simulations demonstrate how in different contexts."
 
 ## Final Check
 
@@ -155,3 +194,4 @@ Before returning a draft:
    could describe a different product.
 7. Read every label, help line, and toast as UI copy: plain nouns and verbs,
    no questions, no marketing words, and no comma it can do without.
+8. Compare the draft with the corrections from Erik above.
