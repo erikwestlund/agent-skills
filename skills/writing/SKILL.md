@@ -137,6 +137,8 @@ Treat every pattern below as a firm ban.
 - **Fragment-style drama.** Write complete sentences.
 - **Slogans and clichés.** Delete phrases such as "Built for teams that ship"
   and "Unlock your potential."
+- **Staged scenarios.** Do not open with "Put," "Imagine," "Suppose," or
+  "Picture" and then describe what happens. Describe what happens.
 - **Personified data.** Erik strongly dislikes this pattern. Data points,
   samples, dots, and simulated draws do not "arrive," "land," "end up,"
   "collect," "appear," or "show up." Never write "see where they land," "see
@@ -200,6 +202,15 @@ here with a short note on the rule it shows.
 - **Third person, not "you."**
   - Before: "You carry two copies of each variant"
   - After: "Each person carries two copies of each variant"
+- **Describe the phenomenon directly.** Do not stage it as a scenario for
+  the reader to perform ("Put a drop of ink in water and it spreads,"
+  "Imagine," "Suppose," "Picture") and then describe the result.
+  - Before: "Put a drop of ink in still water and it spreads, even though
+    nothing stirs it. Each speck of ink is pushed around by water molecules,
+    which are always moving."
+  - After: "A drop of ink in still water spreads, even though nothing stirs
+    it. Water molecules are always moving, and they push each particle of ink
+    in random directions."
 - **Make the thing the subject.** Avoid roundabout locators such as "At
   some of these places."
   - Before: "At some of these places, one version is linked to being a little
