@@ -1,6 +1,6 @@
 # Agent Skills
 
-Cross-project skills for Claude Code and Codex. OpenCode reads
+Cross-project skills for Claude Code, Codex, and Google Antigravity. OpenCode reads
 `~/.claude/skills` as well.
 
 | Skill | For |
@@ -24,7 +24,8 @@ Cross-project skills for Claude Code and Codex. OpenCode reads
 ./install.sh
 ```
 
-This links each `skills/<name>` into `~/.claude/skills/` and `~/.codex/skills/`.
+This links each `skills/<name>` into `~/.claude/skills/`, `~/.codex/skills/`, and
+Antigravity's global `~/.gemini/config/skills/`.
 Edit the files here and the links pick up the changes. Re-run it after adding a
 skill.
 

@@ -8,7 +8,7 @@ set -euo pipefail
 
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 canonical_repo="$HOME/Projects/agent-skills"
-targets=("$HOME/.claude/skills" "$HOME/.codex/skills")
+targets=("$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.gemini/config/skills")
 harness_owned=("synced")
 
 is_harness_owned() {
