@@ -37,6 +37,10 @@ reader is using. Keep only the latter.
 - Use concrete subjects. Attach the explanation to the thing it describes.
 - Name things instead of describing how they relate to something else. Use the
   tools' names or "companion tools" instead of "the tools it works with."
+- Write explanations in the third person. Avoid addressing the reader as
+  "you" in titles and explanatory prose. Write "Each person carries two
+  copies," not "You carry two copies." Imperative instructions for a control,
+  such as "Click 'Play' below," are fine.
 - Use American English spellings: `catalog`, `color`, `gray`, `artifact`, and
   `favor`.
 
@@ -193,6 +197,9 @@ here with a short note on the rule it shows.
     normal distribution." and "With one source of error, ... so the errors
     follow a uniform distribution. With two, the errors follow a triangular
     distribution."
+- **Third person, not "you."**
+  - Before: "You carry two copies of each variant"
+  - After: "Each person carries two copies of each variant"
 - **Use the field's own term.** Astronomers record a star's position, so the
   copy says "position."
 - **Keep the text plain when the visuals are playful.** Do not give examples
