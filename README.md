@@ -10,6 +10,7 @@ Cross-project skills for Claude Code and Codex. OpenCode reads
 | `commit-sync` | After a commit, check the branch against `origin` and report how to synchronize it. |
 | `codex-adversarial-review` | Use Codex to independently review work from non-flagship models. |
 | `php-testing` | Run PHP tests with installed PAO support and parallel execution where supported. |
+| `laravel-ui-checklist` | Blade, Livewire, and Tailwind traps that fail silently, and the paths a new editor field must cover. |
 | `writing` | House prose style and writing conventions. |
 | `file-delivery` | Serve stored files from storage's CDN, never through the app server. |
 | `project-docs` | Dated work logs in `docs/work/`, pickup notes in `docs/notes/`. |

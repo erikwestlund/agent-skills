@@ -134,7 +134,7 @@ Treat every pattern below as a firm ban.
 - **Slogans and clichés.** Delete phrases such as "Built for teams that ship"
   and "Unlock your potential."
 - **Personified data.** Data points, samples, and simulated draws do not
-  "arrive," "appear," or "show up." Say what the quantity is and what happens
+  "arrive," "land," "end up," "collect," "appear," or "show up." Say what the quantity is and what happens
   to it, such as errors that accumulate or heights that pile up.
 
 ## Sentence Construction
@@ -161,6 +161,10 @@ here with a short note on the rule it shows.
 - **Data does not arrive.** Name the quantity and what happens to it.
   - Before: "Watch 5,000 sightings arrive"
   - After: "Watch the errors of 5,000 sightings accumulate"
+  - Before: "Add people and see where they land"
+  - After: "Add people to see the distribution of heights"
+  - Before: "Sighting 4 lands +0.31″ from the true position."
+  - After: "Sighting 4 is +0.31″ from the true position."
   - Before: "Press Play. Most sightings land near the true position."
   - After: "Click 'Play' below to watch how errors in each sighting
     accumulate into a bell shape."
