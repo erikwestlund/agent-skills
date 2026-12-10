@@ -211,6 +211,14 @@ here with a short note on the rule it shows.
   - After: "A drop of ink in still water spreads, even though nothing stirs
     it. Water molecules are always moving, and they push each particle of ink
     in random directions."
+- **Drop the comma the sentence reads correctly without.**
+  - Before: "Tall parents tend to have tall children, and much of the reason
+    is DNA."
+  - After: "Tall parents tend to have tall children." The heading already
+    says height is partly genetic, so the second clause went.
+- **State the fact in the heading.** Avoid idioms that imply the fact.
+  - Before: "Height runs partly in families"
+  - After: "Height is partially genetic"
 - **Make the thing the subject.** Avoid roundabout locators such as "At
   some of these places."
   - Before: "At some of these places, one version is linked to being a little
