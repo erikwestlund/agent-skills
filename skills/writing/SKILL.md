@@ -133,9 +133,13 @@ Treat every pattern below as a firm ban.
 - **Fragment-style drama.** Write complete sentences.
 - **Slogans and clichés.** Delete phrases such as "Built for teams that ship"
   and "Unlock your potential."
-- **Personified data.** Data points, samples, and simulated draws do not
-  "arrive," "land," "end up," "collect," "appear," or "show up." Say what the quantity is and what happens
-  to it, such as errors that accumulate or heights that pile up.
+- **Personified data.** Erik strongly dislikes this pattern. Data points,
+  samples, dots, and simulated draws do not "arrive," "land," "end up,"
+  "collect," "appear," or "show up." Never write "see where they land," "see
+  where they end up," "watch them arrive," or "where they collect." Name the
+  quantity and its distribution instead: "Add people to see the distribution
+  of heights," "Watch the errors of 5,000 sightings accumulate." Search every
+  draft for these verbs before returning it.
 
 ## Sentence Construction
 
@@ -161,6 +165,8 @@ here with a short note on the rule it shows.
 - **Data does not arrive.** Name the quantity and what happens to it.
   - Before: "Watch 5,000 sightings arrive"
   - After: "Watch the errors of 5,000 sightings accumulate"
+  - Before: "Release particles and see where they end up"
+  - After: "Add particles to see the distribution of distances"
   - Before: "Add people and see where they land"
   - After: "Add people to see the distribution of heights"
   - Before: "Sighting 4 lands +0.31″ from the true position."
