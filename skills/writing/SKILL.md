@@ -200,6 +200,12 @@ here with a short note on the rule it shows.
 - **Third person, not "you."**
   - Before: "You carry two copies of each variant"
   - After: "Each person carries two copies of each variant"
+- **Make the thing the subject.** Avoid roundabout locators such as "At
+  some of these places."
+  - Before: "At some of these places, one version is linked to being a little
+    taller and the other to being a little shorter."
+  - After: "Some variants are linked to height. One version is associated
+    with being a little taller, and the other with being a little shorter."
 - **Use the field's own term.** Astronomers record a star's position, so the
   copy says "position."
 - **Keep the text plain when the visuals are playful.** Do not give examples
