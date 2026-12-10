@@ -37,10 +37,16 @@ reader is using. Keep only the latter.
 - Use concrete subjects. Attach the explanation to the thing it describes.
 - Name things instead of describing how they relate to something else. Use the
   tools' names or "companion tools" instead of "the tools it works with."
-- Write explanations in the third person. Avoid addressing the reader as
-  "you" in titles and explanatory prose. Write "Each person carries two
-  copies," not "You carry two copies." Imperative instructions for a control,
-  such as "Click 'Play' below," are fine.
+- Agents write explanations in the third person. Do not address the reader
+  as "you" or speak as "we" in titles and explanatory prose. Write "Each
+  person carries two copies," not "You carry two copies." Imperative
+  instructions for a control, such as "Click 'Play' below," are fine. Erik
+  may write "we" in his own text. From a person it reads naturally, and from
+  an agent it does not, so keep his and never add your own.
+- When Erik edits text himself, keep his wording. Fix only factual errors,
+  typos, and broken grammar, with the smallest change that does it. Do not
+  pass his sentences through a style rewrite, and do not apply a reviewer's
+  rewrites of them.
 - Use American English spellings: `catalog`, `color`, `gray`, `artifact`, and
   `favor`.
 
